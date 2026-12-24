@@ -34,3 +34,12 @@ WEIGHT TRACKER — ОБНОВЛЁННАЯ ВЕРСИЯ
 - Напоминания-уведомления проверяются, пока приложение открыто. Статический GitHub Pages не гарантирует выполнение таймера в фоне или при закрытом браузере.
 
 Данные хранятся локально в браузере (localStorage). Телефон и ноутбук не синхронизируются автоматически. Экспортируй копии с обоих устройств.
+
+
+WEIGHT TRACKER 3.0
+- Premium build based on 2.1.
+- Added printable PDF report (browser Print / Save as PDF).
+- JSON backup retained for full restore.
+- Import validates data and asks before replacing current records.
+- Default goal for fresh installs is 75 kg; existing saved goal is preserved.
+- Service worker cache: weight-tracker-v3-0.
